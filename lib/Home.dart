@@ -14,9 +14,10 @@ class _HomeState extends State<Home> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.grey[50],
+      backgroundColor: Colors.white,
+
       appBar: AppBar(
-        backgroundColor: Colors.red,
+        backgroundColor: Colors.teal.shade200,
         elevation: 8,
         // shadowColor: Colors.red,
         toolbarHeight: 100.h,
@@ -30,7 +31,8 @@ class _HomeState extends State<Home> {
         title: Text(
           "SMART SOUND",
           style: TextStyle(
-            color: Colors.white,
+            color: Colors.black,
+            fontStyle: FontStyle.italic,
             fontSize: 35.sp,
             letterSpacing: 1,
           ),

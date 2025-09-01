@@ -8,7 +8,7 @@ class Board2 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
+      backgroundColor: Colors.teal,
       body: Center(
         child: Padding(
           padding: EdgeInsets.all(20.w), // responsive padding
@@ -28,7 +28,9 @@ class Board2 extends StatelessWidget {
                 "Music that listens to you.",
                 style: TextStyle(
                   fontWeight: FontWeight.bold,
-                  fontSize: 25.sp, // responsive font size
+                  fontSize: 28.sp, // re
+                  color: Colors.white,
+                  fontStyle: FontStyle.italic// sponsive font size
                 ),
               ),
 
@@ -38,15 +40,16 @@ class Board2 extends StatelessWidget {
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 16.sp,
+                  color: Colors.white
                 ),
               ),
 
-              SizedBox(height: 120.h),
+              SizedBox(height: 70.h),
 
               ElevatedButton(
                 style: ElevatedButton.styleFrom(
                   elevation: 5,
-                  backgroundColor: Colors.green,
+                  backgroundColor: Colors.white,
                   fixedSize: Size(140.w, 60.h), // responsive button
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.only(
@@ -62,7 +65,7 @@ class Board2 extends StatelessWidget {
                 child: Text(
                   "Next",
                   style: TextStyle(
-                    color: Colors.white,
+                    color: Colors.black,
                     fontWeight: FontWeight.bold,
                     fontSize: 22.sp, // responsive text
                   ),

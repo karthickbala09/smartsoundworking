@@ -98,7 +98,7 @@ class _SmartSoundConnectorState extends State<SmartSoundConnector> {
     final isConnected = _headsetState == HeadsetState.CONNECT;
 
     return Scaffold(
-      backgroundColor: Colors.white,
+      backgroundColor: Colors.teal.shade200,
       body: Center(
         child: Padding(
           padding: EdgeInsets.symmetric(horizontal: 30.w),

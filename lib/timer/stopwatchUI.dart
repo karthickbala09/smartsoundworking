@@ -63,7 +63,8 @@ class _StopwatchuiState extends State<Stopwatchui> {
     final seconds = twoDigits(remainingTime.inSeconds.remainder(60));
 
     return Scaffold(
-      backgroundColor: Colors.red[400],
+      backgroundColor: Colors.teal
+      ,
       body: SingleChildScrollView(
         child: Column(
           children: [
@@ -108,7 +109,7 @@ class _StopwatchuiState extends State<Stopwatchui> {
                 Navigator.pop(context);
               },
               style: ElevatedButton.styleFrom(
-                foregroundColor: Colors.red[400],
+                foregroundColor: Colors.teal,
                 elevation: 8,
                 backgroundColor: Colors.white,
                 minimumSize: Size(150.w, 60.h),

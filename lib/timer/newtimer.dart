@@ -121,7 +121,7 @@ class _TimerUIState extends State<TimerUIs> {
                   height: 250.h,
                   width: double.infinity,
                   decoration: BoxDecoration(
-                    color: Colors.red[400],
+                    color: Colors.teal,
                     borderRadius: BorderRadius.circular(15.r),
                   ),
                   child: Column(
@@ -237,7 +237,7 @@ class _TimerUIState extends State<TimerUIs> {
                   elevation: 10,
                   shadowColor: Colors.black,
                   foregroundColor: Colors.white,
-                  backgroundColor: Colors.red[400],
+                  backgroundColor: Colors.teal,
                   minimumSize: Size(200.w, 60.h),
                 ),
                 child: Text("START", style: TextStyle(fontSize: 25.sp)),
@@ -307,7 +307,7 @@ class _TimerUIState extends State<TimerUIs> {
           decoration: BoxDecoration(
             color: Colors.white,
             border: Border.all(
-              color: Colors.red[400]!,
+              color: Colors.teal,
               width: 1.0.w
             ),
             borderRadius: BorderRadius.circular(12.r),
@@ -315,7 +315,7 @@ class _TimerUIState extends State<TimerUIs> {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Text(bigText, style: TextStyle(fontSize: 25.sp,color: Colors.red[400])),
+              Text(bigText, style: TextStyle(fontSize: 25.sp,color: Colors.teal)),
               Text(smallText),
             ],
           ),

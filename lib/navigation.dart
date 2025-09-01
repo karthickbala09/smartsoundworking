@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:newss/earmonitoring/screen.dart';
 import 'package:newss/timer/newtimer.dart';
 
 import 'Home.dart';
@@ -14,7 +15,7 @@ class Navigation extends StatefulWidget {
 class _ApphomescreenState extends State<Navigation> {
 
   int _currentindex = 0;
-  final List screens =[Home(),Scaffold(),TimerUIs(),Scaffold()];
+  final List screens =[Home(),Scaffold(),TimerUIs(),EarScreen()];
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -24,7 +25,7 @@ class _ApphomescreenState extends State<Navigation> {
       bottomNavigationBar: BottomNavigationBar(
           iconSize: 28,
           currentIndex: _currentindex,
-          selectedItemColor: Colors.red[400],
+          selectedItemColor: Colors.teal,
           unselectedItemColor: Colors.black38,
           type: BottomNavigationBarType.fixed,
           backgroundColor: Colors.grey[50],

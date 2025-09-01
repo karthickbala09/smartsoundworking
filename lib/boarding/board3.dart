@@ -8,7 +8,7 @@ class Board3 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
+      backgroundColor: Colors.teal,
       body: Center(
         child: Padding(
           padding: EdgeInsets.all(20.w), // responsive padding
@@ -20,7 +20,7 @@ class Board3 extends StatelessWidget {
               SizedBox(
                 height: 250.h,
                 width: double.infinity,
-                child: Lottie.asset("assets/earm.json"),
+                child: Lottie.asset("assets/Hearing.json"),
               ),
 
               SizedBox(height: 20.h),
@@ -28,7 +28,9 @@ class Board3 extends StatelessWidget {
                 "Protect your hearing, enjoy longer.",
                 style: TextStyle(
                   fontWeight: FontWeight.bold,
-                  fontSize: 25.sp, // responsive font size
+                    fontSize: 28.sp, // re
+                    color: Colors.white,
+                    fontStyle: FontStyle.italic, // responsive font size
                 ),
               ),
 
@@ -38,6 +40,7 @@ class Board3 extends StatelessWidget {
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 16.sp,
+                  color: Colors.white
                 ),
               ),
 
@@ -46,7 +49,7 @@ class Board3 extends StatelessWidget {
               ElevatedButton(
                 style: ElevatedButton.styleFrom(
                   elevation: 5,
-                  backgroundColor: Colors.green,
+                  backgroundColor: Colors.white,
                   fixedSize: Size(140.w, 60.h), // responsive button
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.only(
@@ -63,7 +66,7 @@ class Board3 extends StatelessWidget {
                 child: Text(
                   "Next",
                   style: TextStyle(
-                    color: Colors.white,
+                    color: Colors.black,
                     fontWeight: FontWeight.bold,
                     fontSize: 22.sp, // responsive text
                   ),

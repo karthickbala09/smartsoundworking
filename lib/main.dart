@@ -1,13 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-
 import 'package:newss/ble.dart';
 import 'package:newss/earmonitoring/screen.dart';
+import 'package:newss/navigation.dart';
 
-
-
-
-
+import 'boarding/board1.dart';
 void main() {
   runApp(const MyApp());
 }
@@ -24,7 +21,7 @@ class MyApp extends StatelessWidget {
       builder: (context, child) {
         return MaterialApp(
           debugShowCheckedModeBanner: true,
-          home: EarScreen()//Board1(),
+          home: Board1(),
         );
       },
 
