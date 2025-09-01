@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:newss/autopause/authopausescreen4.dart';
 import 'package:newss/earmonitoring/screen.dart';
 import 'package:newss/timer/newtimer.dart';
 
@@ -45,6 +46,12 @@ class _HomeState extends State<Home> {
             children: [
               SizedBox(height: 30.h),
               GestureDetector(
+                onTap: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => AutoPauseScreen()),
+                  );
+                },
                 child: morderncontaier(
                   Icon(Icons.earbuds),
                   "QuickPause",

@@ -3,6 +3,7 @@ import 'package:newss/earmonitoring/screen.dart';
 import 'package:newss/timer/newtimer.dart';
 
 import 'Home.dart';
+import 'autopause/authopausescreen4.dart';
 
 
 class Navigation extends StatefulWidget {
@@ -15,7 +16,7 @@ class Navigation extends StatefulWidget {
 class _ApphomescreenState extends State<Navigation> {
 
   int _currentindex = 0;
-  final List screens =[Home(),Scaffold(),TimerUIs(),EarScreen()];
+  final List screens =[Home(),AutoPauseScreen(),TimerUIs(),EarScreen()];
   @override
   Widget build(BuildContext context) {
     return Scaffold(
